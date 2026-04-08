@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">Sykkelutleie</string>
+
+    <string name="home_title">Sykkelutleie</string>
+    <string name="start_booking">Start bestilling</string>
+    <string name="exit">Avslutt</string>
+
+    <string name="home">Hjem</string>
+    <string name="back">Forrige</string>
+    <string name="next">Fortsett</string>
+    <string name="payment">Betaling</string>
+
+    <string name="date_and_customer_info">Dato og kundeinformasjon</string>
+    <string name="start_date">Startdato</string>
+    <string name="number_of_days">Antall dager</string>
+    <string name="adult">Voksen</string>
+    <string name="child">Barn</string>
+    <string name="height_cm">Høyde i cm</string>
+    <string name="age_years">Alder i år</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Avbryt</string>
+
+    <string name="choose_bike_category">Velg sykkelkategori</string>
+    <string name="choose_bike">Velg sykkel</string>
+    <string name="available_bikes">Tilgjengelige sykler</string>
+
+    <string name="road_bike">Road-sykkel</string>
+    <string name="mountain_bike">Mountain-sykkel</string>
+    <string name="hybrid_bike">Hybrid-sykkel</string>
+    <string name="gravel_bike">Gravel-sykkel</string>
+    <string name="kids_bike">Barnesykkel</string>
+
+    <string name="road_bikes_title">Road-sykler</string>
+    <string name="mountain_bikes_title">Mountain-sykler</string>
+    <string name="hybrid_bikes_title">Hybrid-sykler</string>
+    <string name="gravel_bikes_title">Gravel-sykler</string>
+    <string name="kids_bikes_title">KidsBike-sykler</string>
+
+    <string name="all_bikes">Alle</string>
+    <string name="non_electric_bikes">Ikke-elektrisk</string>
+    <string name="electric_bikes">Elektrisk</string>
+    <string name="choose_type_model_size">Velg type, modell og størrelse</string>
+    <string name="recommended_size_title">Anbefalt størrelse basert på din høyde</string>
+    <string name="frame_size">Rammestørrelse</string>
+    <string name="wheel_size">Hjul: %1$d&quot;</string>
+    <string name="frame_size_value">Rammestørrelse: %1$.1f - %2$.1f cm (%3$s)</string>
+    <string name="frame_short_value">Ramme: %1$.1f - %2$.1f cm (%3$s)</string>
+
+    <string name="your_choices">Dine valg</string>
+    <string name="customer_type">Kundetype: %1$s</string>
+    <string name="age_value">Alder: %1$d</string>
+    <string name="height_value">Høyde: %1$d cm</string>
+    <string name="rental_from_date">Leie fra dato: %1$s</string>
+    <string name="days_value">Antall dager: %1$d</string>
+    <string name="category_value">Kategori: %1$s</string>
+    <string name="bike_value">Sykkel: %1$s %2$s</string>
+    <string name="electric_value">Elektrisk: %1$s</string>
+    <string name="size_value">Størrelse: %1$s</string>
+    <string name="total_price">Totalpris: %1$.1f kr</string>
+
+    <string name="yes">Ja</string>
+    <string name="no">Nei</string>
+
+    <string name="adult_value">Voksen</string>
+    <string name="child_value">Barn</string>
+
+    <string name="payment_not_implemented">Betaling er ikke implementert</string>
+    <string name="pay_amount">Betal %1$.1f kr</string>
+    <string name="payment_button">Betal %1$.1f kr</string>
+
+    <string name="bike_icon_description">Sykkelikon</string>
+    <string name="review_choices_message">Kontroller dine valg før du går videre til betaling</string>
+    <string name="bike_brand_label">Sykkelmerke</string>
+    <string name="bike_model_label">Modell</string>
+    <string name="electric_label">Elektrisk</string>
+    <string name="size_label">Størrelse</string>
+    <string name="start_date_label">Leie fra dato</string>
+    <string name="days_label">Antall dager</string>
+    <string name="total_price_label">Totalpris</string>
+</resources>
